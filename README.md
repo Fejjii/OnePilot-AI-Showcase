@@ -1,4 +1,4 @@
-<h1 align="center">OnePilot AI</h1>
+<p align="center"><img src="screenshots/00-banner.png" alt="OnePilot AI: The AI does the work. You approve it." width="100%"></p>
 
 <p align="center">
 <img alt="Python" src="https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white">
